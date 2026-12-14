@@ -29,3 +29,7 @@ The product website is published from [`docs/`](docs/index.html). [Releases](htt
 **Implemented** means exercised code in this repository. **Design** means a documented architecture or control contract. **Roadmap** means work still to be built. The gateway's synthetic providers exercise security and failure boundaries. Banking Archive RAG adds a small learned-encoder ranking experiment, scoped to synthetic English clauses; neither establishes real bank answer quality or enterprise inference capacity.
 
 Future products enter the [architecture portfolio](products/README.md) after they have a specific problem, owner, threat model, repeatable example and evidence. No empty product repositories or implied deployments are needed.
+
+## Enterprise security architecture for AI
+
+Read the separate [Enterprise Security Architecture for AI](articles/enterprise-security-architecture-for-ai.md) article: six domains, 23 areas, five shared foundations, an end-to-end request path, deployment trade-offs, ownership and an explicit acceptance plan. **Stage: reference architecture**, with links to separately scoped implementation evidence.
